@@ -21,9 +21,9 @@ Before anyone can create a poll, we need to know who they are. This phase stays 
 📝 Phase 3: Poll Management (The Core REST API)
 Here, we build the traditional HTTP endpoints for handling poll lifecycles.
 
-[] Task 3.1: Create POST /polls – Allows an authenticated user to create a poll metadata record in Postgres (Question, Options, and Status set to active).
+[Done] Task 3.1: Create POST /polls – Allows an authenticated user to create a poll metadata record in Postgres (Question, Options, and Status set to active).
 
-[] Task 3.2: Create GET /polls/:id – Fetches a poll. If it's active, it will pull the current stats (which we'll hook to Redis later). If it's closed, it pulls the static JSONB results from Postgres.
+[Done] Task 3.2: Create GET /polls/:id – Fetches a poll. If it's active, it will pull the current stats (which we'll hook to Redis later). If it's closed, it pulls the static JSONB results from Postgres.
 
 ⚡ Phase 4: The Real-Time Voting Engine (WebSockets + Redis)
 This is the heart of the app where HTTP writes update an in-memory Redis state and stream changes down to users.
